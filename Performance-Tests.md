@@ -15,6 +15,8 @@ could affect the performance. In order to minimize that do:
 * Disable Bluetooth
 * Kill all running tasks / applications
 
+##
+
 
 ### Logging
 
@@ -30,5 +32,19 @@ Starting from Cocos2d-x v3.3, the "auto run" feature of Sprite Performance Tests
 in the console the output of the tests. This output can be copy & pasted into the
 [spreadsheet][1]
 
+![][2]
+
+### Getting the output of the console
+
+As of today, there are 3 ways to get the performance results:
+
+1. Manually: Run each tests manually and look at the FPS 
+2. Automatically: Run the tests from Xcode (or Visual Studio or Instruments) and use Xcode's console to see the cocos2d output
+3. Automatically: Run the tests from the device, and connect to the cocos2d console using telnet
+
+
+__1__ should be avoided since it is manual. __3__ is preferred over __2__, at least for old iOS devices. __2__ affected the performance on iOS 6 on and iPod Touch 4. 
+
 
 [1]: https://docs.google.com/a/us.chukong-inc.com/spreadsheets/d/1XolpgYfoWszA2rxnVRCAVS7ILAGiV049o5mpL29cwLs/edit#gid=1561044615
+[2]: 
