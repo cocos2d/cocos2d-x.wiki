@@ -93,7 +93,7 @@ __Cons__:
 * Requires WiFi to be ON, violating one of the Basic Rules described above.
 * Requires to touch the Phone every now and then to prevent it from going to sleep (this can be easily fixed in the tests, but as of v3.3 it was not fixed)
 
-__Summary__:
+__Suggested for__:
 * Use this method for automated tests (and fix the "go to sleep bug"!)
 
 #### Getting the results: Xcode / Visual Studio / Instruments
@@ -111,7 +111,7 @@ __Pros__:
 __Cons__:
 * Xcode v6.1 + iPod Touch 4 with iOS 6.1.6 makes some tests to run slower
 
-__Summary__:
+__Suggested for__:
 * Avoid this method since it is not clear why Xcode make the tests run slower. 
 
 
