@@ -32,13 +32,43 @@ Starting from Cocos2d-x v3.3, the "auto run" feature of Sprite Performance Tests
 in the console the output of the tests. This output can be copy & pasted into the
 [spreadsheet][1]
 
-![][2]
+### Measuring the performance
 
-### Getting the output of the console
+Most of the Cocos2d-x performance tests relies on watching the FPS number. Although this is not a reliable way to test how fast a particular component is, it gives us at least a way to know how fast Cocos2d-x is in general.
 
-As of today, there are 3 ways to get the performance results:
+__Note__: The method of taking a look at the FPS __MUST NOT__ be used to measure the performance of a particular algorithm, or function.
+Instead Sampling Profiling like Xcode Instruments, or Linux Perf must be used. Intrusive Profiling is also valid method, like using the `CC_PROFILER_START` and `CC_PROFILER_STOP` macros.
 
-1. Manually: Run each tests manually and look at the FPS 
+#### Looking at the FPS manually
+
+__Pros__:
+* Doesn't require additional services / tools:
+    * Wifi can be turned off
+    * Xcode / Visual Studio are not needed
+* Can be used to test any kind of tests:
+    * eg: Sprite Test with 5250 sprites
+
+__Cons__:
+* Like any other manual process, it is error prone and takes a lot of time.
+
+__Suggested for__:
+* Only to test a few tests. Usually to make sure that the Automated test output is correct.
+
+#### Automated Tests: cocos2d console
+
+The automated tests (as of v3.3 only Sprite Performance Test is automated) logs the results using the `cocos2d::Console::log()` function. That means that the `cocos2d::Console` has the output. And it is possible to get the output by connecting the `cocos2d::Console` by using _telnet_:
+
+    $ telnet 10.0.1.16 5678
+
+_10.0.1.16_ would the IP address of the device.
+
+Once inside the console, you can type _help_ to see all the available commands:
+
+!https://lh3.googleusercontent.com/-fU0BouzMLA8/VH-IFP7vbfI/AAAAAAABJ68/gywTItn0_TY/s640/Screen%2520Shot%25202014-12-03%2520at%25202.00.35%2520PM.png
+
+By default, _cpp-tests_ enables the `cocos2d::Console` and that can be used obtain the output of the console.
+
+
 2. Automatically: Run the tests from Xcode (or Visual Studio or Instruments) and use Xcode's console to see the cocos2d output
 3. Automatically: Run the tests from the device, and connect to the cocos2d console using telnet
 
@@ -47,4 +77,3 @@ __1__ should be avoided since it is manual. __3__ is preferred over __2__, at le
 
 
 [1]: https://docs.google.com/a/us.chukong-inc.com/spreadsheets/d/1XolpgYfoWszA2rxnVRCAVS7ILAGiV049o5mpL29cwLs/edit#gid=1561044615
-[2]: 
