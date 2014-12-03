@@ -64,7 +64,7 @@ _10.0.1.16_ would the IP address of the device.
 
 Once inside the console, you can type _help_ to see all the available commands:
 
-![https://lh3.googleusercontent.com/-fU0BouzMLA8/VH-IFP7vbfI/AAAAAAABJ68/gywTItn0_TY/s640/Screen%2520Shot%25202014-12-03%2520at%25202.00.35%2520PM.png]
+![console help](https://lh3.googleusercontent.com/-fU0BouzMLA8/VH-IFP7vbfI/AAAAAAABJ68/gywTItn0_TY/s640/Screen%2520Shot%25202014-12-03%2520at%25202.00.35%2520PM.png)
 
 By default, _cpp-tests_ enables the `cocos2d::Console` and that can be used obtain the output of the console.
 
