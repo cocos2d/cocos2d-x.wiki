@@ -19,7 +19,7 @@ could affect the performance. In order to minimize that do:
 ### Logging
 
 * Performance Tests must be run before releasing an stable version
-* The results must be logged in this [spreadsheet](1)
+* The results must be logged in this [spreadsheet][1]
 * In order to know the performance of the new release, a comparison must be done with the
 previous versions. The comparison must try to use the same testing environment. As an example:
    * Same devices (MUST)
@@ -28,8 +28,7 @@ previous versions. The comparison must try to use the same testing environment. 
 
 Starting from Cocos2d-x v3.3, the "auto run" feature of Sprite Performance Tests logs
 in the console the output of the tests. This output can be copy & pasted into the
-[spreadsheet](1)
-
+[spreadsheet][1]
 
 
 [1]: https://docs.google.com/a/us.chukong-inc.com/spreadsheets/d/1XolpgYfoWszA2rxnVRCAVS7ILAGiV049o5mpL29cwLs/edit#gid=1561044615
