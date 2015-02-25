@@ -166,3 +166,27 @@ v2.2-beta0:
 
 v2.2:
    - Similar to v2.1.3, but some small features were added. The new features are stable.
+
+## Upgrade the dependencies
+
+The source code of all the dependencies are located in this repo:
+
+* https://github.com/cocos2d/cocos2d-x-3rd-party-libs-src
+
+The dependencies must be compiled in release mode and and then updated to the binary repo:
+
+* https://github.com/cocos2d/cocos2d-x-3rd-party-libs-bin
+
+The binary repo MUST contain and ONLY CONTAIN the binaries compiled from the "bin" repo. Any user should be able to reproduce the content of the "bin" repo by compiling the "src" repo.
+
+Once the new binaries are uploaded to the "bin" repo, a new git tag must be added and pushed eg:
+
+    $ git tag -a v4-deps-3
+    $ git push --tags
+
+Then the new deps must be added in to cocos2d-x by changing the `external/config.json` file:
+
+    $ cd cocos2d-x/external
+    $ vim config.json
+
+then change the `version` property, then commit and finally send a new pull request
